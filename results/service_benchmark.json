@@ -1,0 +1,37 @@
+{
+  "model_id": "3478019d8eccac28",
+  "release_gate": {
+    "passed": true,
+    "checks": {
+      "retrieval_ndcg": true,
+      "calibration_coverage": true,
+      "calibration_precision": true
+    }
+  },
+  "cold": {
+    "requests": 40,
+    "p50_ms": 62.70887149980808,
+    "p95_ms": 100.52814910018242,
+    "accepted": 21,
+    "cache_hits": 0
+  },
+  "warm": {
+    "requests": 40,
+    "p50_ms": 14.996607000057338,
+    "p95_ms": 23.041145899901487,
+    "accepted": 21,
+    "cache_hits": 40
+  },
+  "requests_per_second": 94.47678499607213,
+  "workers": 4,
+  "telemetry": {
+    "requests": 80,
+    "acceptance_rate": 0.525,
+    "p50_ms": 14.820998000004693,
+    "p95_ms": 67.58755859984831,
+    "cache_hit_rate": 0.5,
+    "mean_query_length": 89.775,
+    "mean_score": 0.8621963997256961
+  },
+  "method": "In-process FastAPI TestClient, no network or authentication; machine-specific"
+}
